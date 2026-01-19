@@ -1,0 +1,8 @@
+# Drafts
+
+Generated blog post drafts will be saved here.
+
+The blogger agent creates files with this naming convention:
+- `[slug]-draft.md` - Initial draft
+- `[slug]-polished.md` - After voice polish
+- `[slug]-final.md` - After review/edits

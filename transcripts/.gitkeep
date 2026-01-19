@@ -1,0 +1,27 @@
+# Transcripts
+
+Place YouTube video transcripts here for processing.
+
+## How to get transcripts
+
+### Option 1: YouTube's built-in transcript
+1. Open video on YouTube
+2. Click "..." below the video
+3. Click "Show transcript"
+4. Copy the text
+
+### Option 2: Use a transcript service
+- [Otter.ai](https://otter.ai)
+- [Rev.com](https://rev.com)
+- YouTube Studio (if it's your video)
+
+## Naming convention
+
+Use descriptive names:
+- `2024-01-15-vscode-tips.txt`
+- `debugging-react-apps.txt`
+- `typescript-generics-explained.txt`
+
+## Tip
+
+Clean transcripts work better than raw auto-generated ones. If you have time, do a quick pass to fix obvious errors.

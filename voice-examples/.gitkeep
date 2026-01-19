@@ -1,0 +1,21 @@
+# Voice Examples
+
+Add 3-5 of your best blog posts here as markdown files.
+
+These will be used by the agents to pattern-match your voice style.
+
+## How to add examples
+
+1. Copy your favorite blog posts into this folder as `.md` files
+2. Name them descriptively: `debugging-node-apps.md`, `why-i-switched-to-typescript.md`
+3. Include posts that represent your voice well, not necessarily your most popular ones
+
+## What makes a good example
+
+- Posts where you felt "this sounds like me"
+- Mix of technical and opinion pieces
+- Posts with humor that landed well
+- Posts that got good feedback on voice/style (not just content)
+
+## Minimum recommended: 3 posts
+## Ideal: 5-7 posts of varying types
